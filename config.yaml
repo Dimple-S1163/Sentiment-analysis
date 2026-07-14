@@ -1,0 +1,15 @@
+paths:
+  artifacts_dir: artifacts
+  raw_data_dir: artifacts/raw
+  processed_data_dir: artifacts/processed
+  reports_dir: artifacts/reports
+model:
+  name: distilbert-base-uncased
+  registry_name: sentiment-distilbert
+  max_length: 256
+  labels: [Negative, Neutral, Positive]
+data:
+  dataset: tweet_eval
+  subset: sentiment
+  text_column: text
+  label_column: label
